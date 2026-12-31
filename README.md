@@ -8,7 +8,7 @@ A rule-based Python pipeline that checks whether a customer's data deletion **ac
 
 ### Example: a verified deletion (`demo_01`)
 
-The workflow only reported a partial deletion, but newer evidence shows the account is gone. Files captured after the audit time are excluded.
+The activity log only reported a partial deletion, but newer evidence shows the account is gone. Files captured after the audit time are excluded.
 
 ![Identifiers, activity claims and matched evidence for demo_01](docs/images/demo-evidence.png)
 
