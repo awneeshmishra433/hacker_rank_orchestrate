@@ -1,0 +1,1 @@
+2026-09-01T11:50:00Z level=WARN service=support_platform trace_id=tr-e1 resource_id=support_9011 event=message_pii_scan matched_value="elena@example.com" detector=direct_identifier

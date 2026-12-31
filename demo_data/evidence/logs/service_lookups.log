@@ -1,0 +1,7 @@
+2026-09-14T11:40:00Z level=DEBUG service=account_service trace_id=dtr-101 event=profile_lookup_started resource_id=account_101 lookup_key=maya.chen@example.com
+2026-09-14T11:40:01Z level=INFO service=account_service trace_id=dtr-101 event=profile_lookup_completed resource_id=account_101 rows=0 http_status=404
+2026-09-14T11:41:00Z level=DEBUG service=security_service trace_id=dtr-102 event=audit_record_read_started resource_id=audit_record_101 lookup_key=demo_user_1
+2026-09-14T11:41:01Z level=INFO service=security_service trace_id=dtr-102 event=audit_record_read_completed resource_id=audit_record_101 rows=1 subject_reference=demo_user_1 event_code=ACCOUNT_DELETION_RECORDED retention_until=2032-12-31T23:59:59Z
+2026-09-14T11:42:00Z level=WARN service=support_platform trace_id=dtr-303 resource_id=support_303 event=message_pii_scan matched_value="sofia.old@example.com" detector=direct_identifier
+2026-09-14T11:43:00Z level=DEBUG service=security_service trace_id=dtr-606 event=audit_record_read_started resource_id=audit_record_606 lookup_key=demo_user_6
+2026-09-14T11:43:01Z level=INFO service=security_service trace_id=dtr-606 event=audit_record_read_completed resource_id=audit_record_606 rows=1 subject_reference=demo_user_6 event_code=PRIVACY_REQUEST_ACCEPTED retention_until=2032-12-31T23:59:59Z

@@ -1,0 +1,4 @@
+activity_id,event_time,event_type,source_system,target_system,resource_id,reported_result,details
+act_e1,2026-08-17T10:00:00Z,REDACT_RECORD,worker,support_platform,support_9011,SUCCESS,Worker reported redaction complete for support_9011.
+act_e2,2026-08-20T09:00:00Z,DELETE_RECORD,worker,account_service,account_8812,SUCCESS,Worker reported deletion complete for account_8812.
+act_e3,2026-08-24T11:00:00Z,DISABLE_DATA_FLOW,worker,integration_service,data_flow_9927,SUCCESS,Worker reported connector disabled for data_flow_9927.

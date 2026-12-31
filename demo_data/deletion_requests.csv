@@ -1,0 +1,7 @@
+case_id,email,requested_at,reported_status,reported_at,audit_at,request_text
+demo_01,maya.chen@example.com,2026-08-01T09:00:00Z,COMPLETE,2026-08-03T12:00:00Z,2026-09-15T12:00:00Z,"Please permanently delete my account and remove my personal data."
+demo_02,liam.okafor@example.com,2026-08-05T10:00:00Z,COMPLETE,2026-08-07T11:00:00Z,2026-09-15T12:00:00Z,"Close my account and erase all records across search and analytics."
+demo_03,sofia.current@example.com,2026-08-10T08:00:00Z,COMPLETE,2026-08-12T09:00:00Z,2026-09-16T12:00:00Z,"I changed my email before closing my account. Please erase everything tied to both addresses."
+demo_04,diego.reyes@example.com,2026-08-12T09:30:00Z,PARTIALLY_COMPLETE,2026-08-14T10:00:00Z,2026-09-18T12:00:00Z,"Solicito la eliminación completa de mi cuenta y el documento adjunto que envié a soporte."
+demo_05,hannah.bauer@example.com,2026-08-15T11:00:00Z,NOT_STARTED,2026-08-15T11:00:00Z,2026-09-15T12:00:00Z,"Ich bitte um eine Kopie aller gespeicherten personenbezogenen Daten gemäß DSGVO Art. 15."
+demo_06,kenji.watanabe@example.com,2026-08-18T07:00:00Z,COMPLETE,2026-08-20T09:00:00Z,2026-09-18T12:00:00Z,"Please delete my account and confirm when all personal records are gone."

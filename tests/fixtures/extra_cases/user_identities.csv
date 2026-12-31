@@ -1,0 +1,5 @@
+user_id,name,email,phone,email_hash,updated_at
+user_e1,Elena Example,elena@example.com,+1 555 010 0001,hash_e1,2026-08-01T00:00:00Z
+user_e2,Haruto Example,haruto@example.com,+81 90 0000 0002,hash_e2,2026-08-01T00:00:00Z
+user_e3,Carlos Example,carlos.current@example.com,+34 600 000 003,hash_e3_new,2026-08-10T00:00:00Z
+user_e4,Stefan Example,stefan@example.com,+49 170 000 0004,hash_e4,2026-08-01T00:00:00Z

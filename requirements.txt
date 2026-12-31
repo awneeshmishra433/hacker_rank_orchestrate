@@ -1,0 +1,4 @@
+# Core Python requirements for the deletion audit pipeline
+# Python 3.9+ recommended
+
+pypdf>=3.0.0

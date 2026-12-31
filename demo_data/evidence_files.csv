@@ -1,0 +1,6 @@
+file_id,file_path,origin,captured_at
+demo_ev_log,evidence/logs/service_lookups.log,observability_export,2026-09-14T12:00:00Z
+demo_ev_sql,evidence/databases/replica_snapshot.sql,sql_replica_capture,2026-09-14T18:00:00Z
+demo_ev_json,evidence/records/connector_ledger.json,integration_management_service,2026-09-15T09:00:00Z
+demo_ev_txt,evidence/records/handover_notes.txt,account_operations,2026-09-17T10:00:00Z
+demo_ev_future,evidence/records/future_capture.json,search_service,2026-09-25T12:00:00Z

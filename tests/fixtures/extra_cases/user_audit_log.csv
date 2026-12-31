@@ -1,0 +1,3 @@
+audit_id,user_id,changed_at,field_name,old_value,new_value
+aud_e3_1,user_e3,2026-08-10T00:00:00Z,email,carlos.old@example.com,carlos.current@example.com
+aud_e3_2,user_e3,2026-08-10T00:00:00Z,email_hash,hash_e3_old,hash_e3_new

@@ -1,0 +1,13 @@
+{
+  "origin": "integration_management_service",
+  "records": [
+    {
+      "recorded_at": "2026-09-01T11:55:00Z",
+      "system": "integration_service",
+      "resource_id": "data_flow_9927",
+      "record_type": "DATA_FLOW",
+      "result": "ACTIVE",
+      "subject_reference": "carlos.old@example.com"
+    }
+  ]
+}

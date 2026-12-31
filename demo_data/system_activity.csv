@@ -1,0 +1,5 @@
+activity_id,event_time,event_type,source_system,target_system,resource_id,reported_result,details
+demo_act_1,2026-08-03T11:30:00Z,DELETE_RECORD,deletion_worker,account_service,account_101,PARTIAL,Worker reported partial state for account_101.
+demo_act_2,2026-08-07T10:30:00Z,DELETE_RECORD,deletion_worker,account_service,account_202,SUCCESS,Worker reported account_202 removed.
+demo_act_3,2026-08-12T08:30:00Z,REDACT_RECORD,deletion_worker,support_platform,support_303,SUCCESS,Worker claimed redaction completed for support_303.
+demo_act_4,2026-08-12T08:45:00Z,BLOCK_RESTORE,deletion_worker,backup_service,backup_303,SUCCESS,Worker claimed restore blocked for backup_303.

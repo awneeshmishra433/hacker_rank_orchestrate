@@ -1,0 +1,4 @@
+file_id,file_path,origin,captured_at
+ev_support_log,evidence/logs/support_trace.log,support_platform,2026-09-01T12:00:00Z
+ev_account_sql,evidence/databases/accounts.sql,account_service,2026-09-01T12:00:00Z
+ev_connector_json,evidence/records/connectors.json,integration_management_service,2026-09-01T12:00:00Z

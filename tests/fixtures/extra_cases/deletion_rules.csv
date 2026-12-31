@@ -1,0 +1,9 @@
+rule_id,data_category,condition,required_action
+rule_01,USER_PROFILE,Always,DELETE
+rule_03,SEARCH_INDEX_ENTRY,Always,DELETE
+rule_05,SUPPORT_MESSAGE,"Conversation contains shared context",REDACT
+rule_06,SUPPORT_ATTACHMENT,"Attachment belongs only to the deletion subject",DELETE
+rule_07,ANALYTICS_PROFILE,"Record is still attributable to a user",ANONYMIZE
+rule_12,SECURITY_AUDIT_LOG,"Within retention period",RETAIN
+rule_14,BACKUP_ARCHIVE,"Restore access can be blocked",RETAIN
+rule_15,ACCOUNT_TOMBSTONE,"Stable internal user_id only",REDACT

@@ -1,0 +1,14 @@
+{
+  "snapshots": [
+    {
+      "data_store": "search_service",
+      "captured_at": "2026-09-10T00:00:00Z",
+      "records": [
+        {
+          "resource_id": "search_future_101",
+          "email": "maya.chen@example.com"
+        }
+      ]
+    }
+  ]
+}
