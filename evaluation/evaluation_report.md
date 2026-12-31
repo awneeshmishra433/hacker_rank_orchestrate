@@ -1,6 +1,6 @@
 # Evaluation Report
 
-This report records only metrics produced by running the code in this repository. No fabricated model usage, token counts, or unverified claims are included.
+This report records only metrics produced by running the code in this repository.
 
 > **Reproducing the 32-case scores:** The 32-case development-set metrics below require HackerRank's dataset, which is not redistributed in this repository. You can obtain the starter repository here:
 > https://github.com/interviewstreet/hackerrank-orchestrate-october26
