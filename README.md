@@ -83,6 +83,12 @@ The HackerRank dataset is not included here. To reproduce these scores, get it f
 
 Started at HackerRank Orchestrate (October 2026), "Ghost Data Still Exists", and improved afterwards with AI coding assistance.
 
+## Contact
+
+- **Awneesh Mishra**
+- Email: [awneeshmishra433@gmail.com](mailto:awneeshmishra433@gmail.com)
+- GitHub: [github.com/awneeshmishra433](https://github.com/awneeshmishra433)
+
 ## License
 
 [MIT](LICENSE)
